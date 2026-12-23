@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading page...</title>
+    <script>
+      const siteBase = "/scdlab";
+      const route = window.location.pathname.slice(siteBase.length);
+      if (
+        window.location.pathname.startsWith(`${siteBase}/`) &&
+        /^\/(admin|people|publications|research|projects|courses|members|gallery|schedule)(\/|$)/.test(route)
+      ) {
+        window.location.replace(
+          `${siteBase}/?p=${encodeURIComponent(route)}`,
+        );
+      }
+    </script>
+  </head>
+  <body>
+    <p>Loading page…</p>
+  </body>
+</html>
