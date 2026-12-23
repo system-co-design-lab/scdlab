@@ -340,7 +340,8 @@ export const siteContentInitialValue = {
   investigator: investigatorInitialValue,
 };
 
-const projectId = import.meta.env.VITE_SANITY_PROJECT_ID?.trim() ?? "";
+const projectId =
+  import.meta.env.VITE_SANITY_PROJECT_ID?.trim() || "8utbeerw";
 export const sanityDataset =
   import.meta.env.VITE_SANITY_DATASET?.trim() || "production";
 export const isSanityConfigured =
