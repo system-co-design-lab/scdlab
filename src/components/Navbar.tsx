@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const navItems = [
   { name: 'Home', path: '/' },
-  { name: 'Princiopal Investigator', path: '/people' },
+  { name: 'Principal Investigator', path: '/people' },
   { name: 'Publications', path: '/publications' },
    { name: 'Courses', path: '/courses' },
   { name: 'Research', path: '/research' },
