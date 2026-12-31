@@ -169,11 +169,24 @@ export const schemaTypes = [
       ]),
       recordListField("gallery", "Gallery", [
         stringField("title", "Title"),
-        imageField("image", "Image"),
+        defineField({
+          name: "images",
+          title: "Images",
+          type: "array",
+          of: [defineArrayMember({ type: "image", options: { hotspot: true } })],
+          options: { layout: "grid" },
+        }),
+        imageField("image", "Image (old, single)"),
         textField("description", "Description"),
         stringField("date", "Date"),
       ]),
-      recordListField("schedule", "Schedule and events", [
+      recordListField("schedule", "Activities", [
+        defineField({
+          name: "category",
+          title: "Category",
+          type: "string",
+          options: { list: ["Events", "Achievements"], layout: "radio" },
+        }),
         stringField("title", "Event title"),
         stringField("date", "Date"),
         stringField("time", "Time"),

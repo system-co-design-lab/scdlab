@@ -77,11 +77,13 @@ export interface SiteContent {
   }>;
   gallery: Array<{
     title: string;
+    images?: CmsImage[];
     image: CmsImage | null;
     description: string;
     date: string;
   }>;
-  schedule: Array<{
+  schedule: Array<{    
+    category?: string;
     title: string;
     date: string;
     time: string;

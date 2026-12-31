@@ -1,3 +1,4 @@
+import { toast } from "sonner";
 import Hero from "@/components/Hero";
 import SectionHeader from "@/components/SectionHeader";
 import { getCmsImageUrl } from "@/lib/siteContent";
@@ -18,15 +19,14 @@ const Members = () => {
               return (
                 <article
                   key={`${member.name}-${member.role}`}
-                  className="card-academic"
+                  className="card-academic text-center"
                 >
                   {photo && (
                     <img
-                      src={photo}
+                      src={`${photo}&w=600`}
                       alt={member.name}
-                      className="mb-4 h-48 w-full rounded-lg object-cover"
-                    />
-                  )}
+                      className="mx-auto mb-4 aspect-[3/4] w-48 rounded-lg object-cover object-top"
+                    />                  )}
                   <h2 className="text-xl font-semibold">{member.name}</h2>
                   {member.role && (
                     <p className="mt-1 text-sm text-accent">{member.role}</p>
@@ -34,16 +34,23 @@ const Members = () => {
                   {member.bio && (
                     <p className="mt-3 text-muted-foreground">{member.bio}</p>
                   )}
-                  {member.researchInterests.length > 0 && (
+                  {member.researchInterests?.length > 0 && (
                     <p className="mt-3 text-sm text-muted-foreground">
                       {member.researchInterests.join(" · ")}
                     </p>
                   )}
-                  <div className="mt-4 flex gap-4 text-sm">
+                  <div className="mt-4 flex justify-center gap-4 text-sm">
                     {member.email && (
-                      <a className="text-accent underline" href={`mailto:${member.email}`}>
-                        Email
-                      </a>
+                      <button
+                        className="break-all text-accent hover:underline"
+                        title="Click to copy"
+                        onClick={async () => {
+                          await navigator.clipboard.writeText(member.email);
+                          toast("Email copied");
+                        }}
+                      >
+                        {member.email}
+                      </button>
                     )}
                     {member.website && (
                       <a

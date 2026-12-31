@@ -11,9 +11,9 @@ const navItems = [
    { name: 'Courses', path: '/courses' },
   { name: 'Research', path: '/research' },
   { name: 'Projects', path: '/projects' },
-  { name: 'Members', path: '/Members' },
+  { name: 'Members', path: '/members' },
   { name: 'Gallery', path: '/gallery' },
-  { name: 'Schedule', path: '/schedule' },
+  { name: 'Activities', path: '/schedule' },
 ];
 
 const Navbar = () => {
