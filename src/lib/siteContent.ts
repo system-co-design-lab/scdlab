@@ -94,9 +94,9 @@ export interface SiteContent {
 
 export const defaultSiteContent: SiteContent = {
   hero: {
-    title: "Scalable Architecture Lab",
+    title: "System Co-Design Lab",
     subtitle:
-      "SAL is recruiting passionate undergraduate, masters, and Ph.D students interested in computer architecture, memory systems, and high-performance computing.",
+      "SCD Lab is recruiting passionate undergraduate, masters, and Ph.D students interested in computer architecture, memory systems, and high-performance computing.",
     backgroundImage: null,
   },
   home: {
