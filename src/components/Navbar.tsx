@@ -11,9 +11,9 @@ const navItems = [
    { name: 'Courses', path: '/courses' },
   { name: 'Research', path: '/research' },
   { name: 'Projects', path: '/projects' },
-  { name: 'Members', path: '/Members' },
+  { name: 'Members', path: '/members' },
   { name: 'Gallery', path: '/gallery' },
-  { name: 'Schedule', path: '/schedule' },
+  { name: 'Activities', path: '/schedule' },
 ];
 
 const Navbar = () => {
@@ -47,9 +47,9 @@ const Navbar = () => {
               <img src={logo} alt="Logo" className="w-full h-full object-contain" />
             </div>
             <div className="hidden sm:block">
-              <span className="text-hero-foreground font-serif text-xl font-bold">SAL</span>
+              <span className="text-hero-foreground font-serif text-xl font-bold">SCD</span>
               <span className="text-hero-foreground/60 text-sm block -mt-1">
-                Scalable Architecture Lab
+                System Co-Design Lab
               </span>
             </div>
           </Link>
